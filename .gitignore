@@ -1,0 +1,30 @@
+# Python / Virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build / Packaging
+build/
+dist/
+*.exe
+*.msi
+
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

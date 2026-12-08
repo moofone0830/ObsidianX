@@ -1,0 +1,10 @@
+{
+  "description": "SHA-256 惡意檔案雜湊黑名單（可自行擴充）",
+  "hashes": {
+    "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f": {
+      "name": "EICAR-Test-File",
+      "severity": "high",
+      "category": "test-signature"
+    }
+  }
+}

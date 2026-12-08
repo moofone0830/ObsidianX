@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "av-scanner"
+version = "0.1.0"
+description = "輕量級 Python 防毒掃描器（支援 YARA 特徵碼、SHA-256 雜湊比對、隔離區與 CLI / GUI 雙介面）"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "yara-python>=4.5.0",
+    "customtkinter>=5.2.0",
+    "psutil>=6.0.0",
+    "pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+av-scan = "av_scanner.cli:main"
+av-gui = "av_scanner.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
